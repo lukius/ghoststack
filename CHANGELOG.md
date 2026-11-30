@@ -11,6 +11,14 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
+## [2.0.4] — 2026-11-30
+
+### Security
+
+- **Debian security fix in the image:** `libzstd1` 1.5.7+dfsg-1+deb13u1 (CVE-2026-124851). Images up to and including 2.0.3 carry the vulnerable version. Pull the new image. Non-Docker installs are not affected.
+
+---
+
 ## [2.0.3] — 2026-11-09
 
 ### Security
@@ -123,7 +131,8 @@ Initial release, under the project's original name, CryptoDash.
 - Backend: 20 pytest test modules covering auth, wallets, dashboard, settings, refresh, history, scheduler, security, repositories, models, database, exception handlers, and all three external API clients
 - Frontend: Vitest component and store tests (WalletTable, AddWalletDialog, TimeRangeSelector, auth store, wallets store)
 
-[Unreleased]: https://github.com/lukius/ghoststack/compare/v2.0.3...HEAD
+[Unreleased]: https://github.com/lukius/ghoststack/compare/v2.0.4...HEAD
+[2.0.4]: https://github.com/lukius/ghoststack/compare/v2.0.3...v2.0.4
 [2.0.3]: https://github.com/lukius/ghoststack/compare/v2.0.2...v2.0.3
 [2.0.2]: https://github.com/lukius/ghoststack/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/lukius/ghoststack/compare/v2.0.0...v2.0.1
