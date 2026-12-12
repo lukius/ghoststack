@@ -1,7 +1,7 @@
 {
   "name": "ghoststack-frontend",
   "private": true,
-  "version": "2.0.3",
+  "version": "2.0.4",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -33,9 +33,15 @@
     "prettier": "^3.10.1",
     "tailwindcss": "^3.4.19",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.74.0",
+    "typescript-eslint": "^8.75.0",
     "vite": "^8.4.0",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.3.14"
+  },
+  "overrides": {
+    "js-beautify": {
+      "glob": "^14.0.6",
+      "editorconfig": "^4.0.3"
+    }
   }
 }

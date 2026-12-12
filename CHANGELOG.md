@@ -11,6 +11,20 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
+## [2.0.4] — 2026-12-12
+
+### Security
+
+- **Debian security fixes in the image:** `libzstd1` 1.5.7+dfsg-1+deb13u1 (CVE-2026-124851) and OpenSSL 3.5.10-1~deb13u1 in `libssl3t64`, `openssl` and `openssl-provider-legacy` (CVE-2026-107494, CVE-2026-124709). Images up to and including 2.0.3 carry the vulnerable versions. Pull the new image. Non-Docker installs are not affected.
+- **Patched frontend build dependencies:** `cross-spawn` 7.1.2, `minimatch` 11.0.12, `glob` 14.0.9 and `ws` 8.23.2. These are only used to build and test the frontend and are not in the image.
+
+### Changed
+
+- **Upgraded runtime dependencies:** `fastapi` 0.165.0, `uvicorn` 0.55.0, `sqlalchemy` 2.1.9, `httpx` 0.29.0, `pydantic` 2.14.4 and `python-multipart` 0.0.34.
+- **Upgraded frontend dependencies,** including `vue` 3.5.46, `vue-router` 4.6.5 and `chart.js` 4.6.2.
+
+---
+
 ## [2.0.3] — 2026-11-09
 
 ### Security
@@ -123,7 +137,8 @@ Initial release, under the project's original name, CryptoDash.
 - Backend: 20 pytest test modules covering auth, wallets, dashboard, settings, refresh, history, scheduler, security, repositories, models, database, exception handlers, and all three external API clients
 - Frontend: Vitest component and store tests (WalletTable, AddWalletDialog, TimeRangeSelector, auth store, wallets store)
 
-[Unreleased]: https://github.com/lukius/ghoststack/compare/v2.0.3...HEAD
+[Unreleased]: https://github.com/lukius/ghoststack/compare/v2.0.4...HEAD
+[2.0.4]: https://github.com/lukius/ghoststack/compare/v2.0.3...v2.0.4
 [2.0.3]: https://github.com/lukius/ghoststack/compare/v2.0.2...v2.0.3
 [2.0.2]: https://github.com/lukius/ghoststack/compare/v2.0.1...v2.0.2
 [2.0.1]: https://github.com/lukius/ghoststack/compare/v2.0.0...v2.0.1
